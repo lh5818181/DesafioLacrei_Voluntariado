@@ -1,3 +1,10 @@
+# Desafio Lacrei Saúde — Voluntariado (Next.js + TypeScript)
+
+Segunda versão do desafio técnico front-end da Lacrei Saúde (voluntariado), em Next.js + TypeScript + Tailwind. **Atenção: a página inicial ainda é o template padrão do `create-next-app` — o desafio não foi implementado nesta versão.** A versão funcional é a do repositório [challangeLacrei](https://github.com/lh5818181/challangeLacrei) (deploy: https://challange-lacrei.vercel.app/).
+
+---
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
